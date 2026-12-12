@@ -1,6 +1,7 @@
 ### EX9 Preprocessing on Twitter Data using Rapidminer
-### DATE: 
+
 ### AIM: To implement preprocessing technique on Twitter Data using Rapidminer
+
 ### Description: 
 <div align = "justify">
 RapidMiner provides data mining and machine learning procedures including: data loading and transformation (ETL), data preprocessing and visualization, 
@@ -27,4 +28,13 @@ for this purpose.
 
 ### Output:
 
+<img width="1137" height="451" alt="image" src="https://github.com/user-attachments/assets/5e13fc4d-8583-460f-ae48-40917f7e9019" />
+
+<img width="1119" height="429" alt="image" src="https://github.com/user-attachments/assets/877026e7-c248-4d20-8f50-03e735fcb071" />
+
+<img width="1512" height="1074" alt="image" src="https://github.com/user-attachments/assets/a6eb9bf4-dff9-4b1c-863f-8275a69faa73" />
+
+
 ### Result:
+
+Thus, the preprocessing technique on twitter data in Rapidminer has been implemented.
